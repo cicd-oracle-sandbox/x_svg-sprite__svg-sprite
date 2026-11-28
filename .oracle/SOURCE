@@ -1,0 +1,4 @@
+upstream: https://github.com/svg-sprite/svg-sprite
+commit: 2a6962c2042a363381e1cefb5b8622c7d8e09c0d
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied and .github/dependabot.yml was removed (so Dependabot does not open PRs in the sandbox).
